@@ -1,0 +1,16 @@
+table{
+    border: 2px solid black;
+}
+tr, td, th{
+    border: 1px solid black;
+    text-align: center;
+}
+p{
+    font-size: 10px;
+}
+#legyen-szurkebb{
+    background-color: grey;
+}
+#idk{display: flex;
+justify-content: center;
+align-items: center;}
